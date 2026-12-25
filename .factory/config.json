@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "projectId": "27e5d98a-7602-4360-b5e7-e12ca32fdb21",
+  "git": {
+    "host": "github.com",
+    "repository": "dobeerman/test-christmas"
+  },
+  "agent": {
+    "provider": "copilot"
+  },
+  "checks": [
+    "git diff --check HEAD"
+  ],
+  "issue": {
+    "fields": {
+      "problem": [
+        "Problem / Context"
+      ],
+      "expectedBehavior": [
+        "Expected Behavior"
+      ],
+      "acceptanceCriteria": [
+        "Acceptance Criteria"
+      ],
+      "constraints": [
+        "Technical Constraints"
+      ],
+      "context": [
+        "Additional Context"
+      ]
+    }
+  }
+}
