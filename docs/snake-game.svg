@@ -12,7 +12,7 @@
   <rect width="1200" height="900" fill="url(#bg)"/>
   <g font-family="Inter, Arial, sans-serif" fill="#eff7e8">
     <text x="290" y="150" font-family="Georgia, serif" font-size="72" font-weight="700">Snake</text>
-    <text x="290" y="108" fill="#aab9a4" font-size="16" font-weight="700" letter-spacing="3">CLASSIC ARCADE</text>
+    <text x="290" y="72" fill="#aab9a4" font-size="16" font-weight="700" letter-spacing="3">CLASSIC ARCADE</text>
   </g>
   <g text-anchor="end">
     <text x="910" y="108" font-family="Inter, Arial, sans-serif" fill="#aab9a4" font-size="14" font-weight="700" letter-spacing="2">SCORE</text>

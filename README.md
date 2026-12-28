@@ -4,6 +4,15 @@ A polished, browser-based take on the classic Snake arcade game, built with Next
 
 ![Snake game screenshot](docs/snake-game.svg)
 
+## Features
+
+- A 20 x 20 grid with smooth keyboard controls
+- Randomized food placement
+- Live score tracking
+- Idle, playing, paused, and game-over states
+- Restart and pause controls
+- Responsive layout for desktop and smaller screens
+
 ## How to play
 
 Guide the snake around the 20 x 20 board and eat the red food to grow. Each piece of food increases your score by one.
